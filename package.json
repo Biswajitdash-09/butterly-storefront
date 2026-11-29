@@ -1,0 +1,30 @@
+{
+  "name": "butterly",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint .",
+    "optimize-model": "node scripts/extract-textures.mjs && node scripts/process-textures.mjs && node scripts/optimize-model.mjs"
+  },
+  "dependencies": {
+    "lenis": "1.1.13",
+    "next": "16.4.6",
+    "react": "19.2.0",
+    "react-dom": "19.2.0",
+    "three": "0.160.0"
+  },
+  "devDependencies": {
+    "@gltf-transform/cli": "4.5.1",
+    "@types/node": "24.10.1",
+    "@types/react": "19.2.7",
+    "@types/react-dom": "19.2.3",
+    "@types/three": "0.160.0",
+    "eslint": "9.39.1",
+    "eslint-config-next": "16.4.6",
+    "sharp": "0.34.5",
+    "typescript": "5.9.3"
+  }
+}
